@@ -1,0 +1,20 @@
+{
+  "focus_address_bar": "Ctrl+L",
+  "new_tab": "Ctrl+T",
+  "close_tab": "Ctrl+W",
+  "save_page": "Ctrl+S",
+  "view_source": "Ctrl+U",
+  "open_settings": "Ctrl+,",
+  "reload": "F5",
+  "toggle_fullscreen": "F11",
+  "go_back": "Alt+Left",
+  "go_forward": "Alt+Right",
+  "zoom_reset": "Ctrl+0",
+  "zoom_in_primary": "ZoomIn",
+  "zoom_in_alt1": "Ctrl+=",
+  "zoom_in_alt2": "Ctrl++",
+  "zoom_out_primary": "ZoomOut",
+  "zoom_out_alt": "Ctrl+-",
+  "lang_english": "Ctrl+Shift+E",
+  "lang_russian": "Ctrl+Shift+R"
+}
